@@ -1,0 +1,17 @@
+<?php
+
+namespace App\Services\System;
+
+use App\Exceptions\Exception;
+use App\Exceptions\AdminException;
+use App\Models\System\{{Name}};
+
+class UserService extends BaseService
+{
+    public function __construct({{Name}} ${{modelName}})
+    {
+        $this->model = ${{modelName}};
+    }
+
+    {{lists}}
+}

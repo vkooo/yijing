@@ -1,0 +1,16 @@
+{
+    "name": "Kefu",
+    "alias": "kefu",
+    "description": "",
+    "keywords": [],
+    "active": 1,
+    "order": 0,
+    "providers": [
+        "Modules\\Kefu\\Providers\\KefuServiceProvider"
+    ],
+    "aliases": {},
+    "files": [
+        "helpers/functions.php"
+    ],
+    "requires": []
+}

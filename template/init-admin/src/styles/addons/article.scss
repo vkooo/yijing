@@ -1,0 +1,272 @@
+.fart-preview {
+    height: 800px;
+    width: 100%;
+    float: left;
+    border: 1px solid #f1f1f1;
+
+    section {
+        padding: 0px;
+        margin: 0px;
+    }
+
+    .title {
+        height: 50px;
+        background: #00a8e8;
+        color: #fff;
+        text-align: center;
+        line-height: 50px;
+        font-size: 18px;
+        cursor: default;
+        display: none;
+    }
+
+    .top {
+        height: 50px;
+        background: #3e4144 url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAZAAAAA8CAIAAADHdHu6AAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyJpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMy1jMDExIDY2LjE0NTY2MSwgMjAxMi8wMi8wNi0xNDo1NjoyNyAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENTNiAoV2luZG93cykiIHhtcE1NOkluc3RhbmNlSUQ9InhtcC5paWQ6MTYxMTAxQjg2MDM4MTFFNTk3ODJCMkM0QzEwM0I4REUiIHhtcE1NOkRvY3VtZW50SUQ9InhtcC5kaWQ6MTYxMTAxQjk2MDM4MTFFNTk3ODJCMkM0QzEwM0I4REUiPiA8eG1wTU06RGVyaXZlZEZyb20gc3RSZWY6aW5zdGFuY2VJRD0ieG1wLmlpZDoxNjExMDFCNjYwMzgxMUU1OTc4MkIyQzRDMTAzQjhERSIgc3RSZWY6ZG9jdW1lbnRJRD0ieG1wLmRpZDoxNjExMDFCNzYwMzgxMUU1OTc4MkIyQzRDMTAzQjhERSIvPiA8L3JkZjpEZXNjcmlwdGlvbj4gPC9yZGY6UkRGPiA8L3g6eG1wbWV0YT4gPD94cGFja2V0IGVuZD0iciI/PmCsi6sAAAsKSURBVHja7J0LWI3Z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) center -3px no-repeat;
+        overflow: hidden;
+        cursor: default;
+
+        p {
+            height: 20px;
+            width: 260px;
+            margin: auto;
+            font-size: 16px;
+            color: #fff;
+            margin-top: 24px;
+            text-align: center;
+            line-height: 20px;
+            overflow: hidden;
+            white-space: nowrap;
+            text-overflow: ellipsis;
+            content: "...";
+        }
+    }
+
+    .main {
+        height: 750px;
+        overflow-y: auto;
+        padding: 10px;
+    }
+}
+
+.fart-rich-primary {
+    height: 750px;
+    padding: 20px 15px 15px;
+    background: #fff;
+    cursor: default;
+
+    .fart-rich-title {
+        margin-bottom: 10px;
+        line-height: 1.4;
+        font-weight: 400;
+        font-size: 24px;
+        word-break: break-all;
+    }
+
+    .fart-rich-mate {
+        margin-bottom: 18px;
+        line-height: 20px;
+        overflow: hidden;
+
+        .fart-rich-mate-text {
+            margin-right: 8px;
+            margin-bottom: 10px;
+            font-size: 16px;
+            color: #8c8c8c;
+            float: left;
+        }
+
+        .href {
+            color: #607fa6;
+        }
+    }
+
+    .fart-rich-content {
+        min-height: 400px;
+        font-size: 16px;
+        word-break: break-all;
+        word-wrap: break-word;
+
+        img {
+            max-width: 100%;
+        }
+    }
+
+    .fart-rich-tool {
+        height: auto;
+        padding-top: 15px;
+        line-height: 32px;
+        overflow: hidden;
+
+        .fart-rich-tool-text {
+            margin-right: 10px;
+            font-size: 16px;
+            color: #8c8c8c;
+            text-decoration: none;
+            float: left;
+        }
+
+        .link {
+            color: #607fa6;
+        }
+
+        .right {
+            float: right;
+        }
+
+        .fart-rich-tool-like {
+            height: 13px;
+            width: 13px;
+            margin-left: 8px;
+            // background: url('./like.png') 0 0 no-repeat;
+            background-size: 100% auto;
+            display: inline-block;
+        }
+    }
+
+    .fart-rich-sift {
+        height: auto;
+        background: #ddd;
+        padding: 30px 15px 0px;
+        display: none;
+
+        .fart-rich-sift-line {
+            height: 21px;
+            position: relative;
+
+            .fart-rich-sift-border {
+                height: 0px;
+                width: 100%;
+                border-top: 1px dashed #eee;
+                position: absolute;
+                top: 10px;
+                left: 0px;
+                z-index: 1;
+            }
+
+            .fart-rich-sift-text {
+                height: 21px;
+                width: 100%;
+                font-size: 14px;
+                color: #999;
+                line-height: 21px;
+                text-align: center;
+                font-size: 16px;
+                z-index: 2;
+                position: absolute;
+                top: 0px;
+                left: 0px;
+
+                a {
+                    display: inline-block;
+                    padding: 0px 5px;
+                    background: #ddd;
+                    color: #999;
+                    height: 21px;
+                    max-width: 80%;
+                    overflow: hidden;
+                    white-space: nowrap;
+                    text-overflow: ellipsis;
+                    content: "...";
+                }
+            }
+        }
+
+        .fart-rich-sift-img {
+            min-height: 10px;
+            background: #fff;
+            margin-top: 12px;
+            padding: 6px;
+
+            img {
+                width: 100%;
+                border: 0px;
+                display: block;
+            }
+        }
+
+        .fart-rich-sift-more {
+            line-height: 60px;
+            font-size: 16px;
+            color: #607fa6;
+            text-align: center;
+            height: 60px;
+            margin: auto;
+            max-width: 80%;
+            overflow: hidden;
+            white-space: nowrap;
+            text-overflow: ellipsis;
+            content: "...";
+        }
+    }
+
+    .fart-product {
+        display: none;
+
+        .advs {
+            min-height: 10px;
+            background: #eee;
+            padding: 5px;
+            margin-bottom: 15px;
+            border: 1px dotted #ccc;
+            border-radius: 5px;
+            overflow: hidden;
+
+            .addbtn {
+                height: 40px;
+                border: 1px dotted #ccc;
+                line-height: 40px;
+                font-size: 18px;
+                color: #bbb;
+                text-align: center;
+                cursor: pointer;
+                margin: 5px;
+                background: #fff;
+            }
+        }
+
+        .adv {
+            height: 100px;
+            background: #fff;
+            border: 1px solid #ddd;
+            margin: 5px;
+            padding: 5px;
+            border-radius: 5px;
+            position: relative;
+
+            .img {
+                height: 88px;
+                width: auto;
+                min-width: 88px;
+                max-width: 250px;
+                background: #ccc;
+                float: left;
+                margin-right: 15px;
+
+                img {
+                    height: 100%;
+                    width: auto;
+                }
+            }
+
+            .info {
+                height: 90px;
+            }
+
+            .del {
+                height: 24px;
+                width: 24px;
+                background: rgba(0, 0, 0, 0.5);
+                text-align: center;
+                line-height: 24px;
+                color: #fff;
+                font-size: 18px;
+                position: absolute;
+                top: -10px;
+                right: -10px;
+                border-radius: 30px;
+                cursor: pointer;
+            }
+        }
+    }
+}

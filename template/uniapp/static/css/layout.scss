@@ -1,0 +1,193 @@
+/* ====================== */
+/* FLEX 布局工具类集合 */
+/* ====================== */
+
+/* 基础Flex容器 - 启用flex布局 */
+.flex {
+  display: flex;
+}
+
+/* 主轴方向控制 */
+.flex-row {          /* 默认方向：水平排列（从左到右） */
+  flex-direction: row;
+}
+.flex-row-reverse {  /* 水平反向排列（从右到左） */
+  flex-direction: row-reverse;
+}
+.flex-column {       /* 垂直排列（从上到下） */
+  flex-direction: column;
+}
+.flex-column-reverse { /* 垂直反向排列（从下到上） */
+  flex-direction: column-reverse;
+}
+
+/* 主轴对齐方式（水平方向） */
+.flex-justify-start {   /* 起始位置对齐（左对齐） */
+  justify-content: flex-start;
+}
+.flex-justify-end {     /* 末尾位置对齐（右对齐） */
+  justify-content: flex-end;
+}
+.flex-justify-center {  /* 居中对齐 */
+  justify-content: center;
+}
+.flex-justify-between { /* 两端对齐，项目间隔相等 */
+  justify-content: space-between;
+}
+.flex-justify-around {  /* 每个项目两侧间隔相等 */
+  justify-content: space-around;
+}
+.flex-justify-evenly {  /* 项目间隔和边框间隔完全相等 */
+  justify-content: space-evenly;
+}
+
+/* 交叉轴对齐方式（垂直方向） */
+.flex-align-start {    /* 顶部对齐 */
+  align-items: flex-start;
+}
+.flex-align-end {      /* 底部对齐 */
+  align-items: flex-end;
+}
+.flex-align-center {   /* 垂直居中对齐 */
+  align-items: center;
+}
+.flex-align-baseline { /* 基线对齐（文本基线对齐） */
+  align-items: baseline;
+}
+.flex-align-stretch {  /* 拉伸填充容器（默认值） */
+  align-items: stretch;
+}
+
+/* 多行布局控制 */
+.flex-wrap {          /* 允许换行 */
+  flex-wrap: wrap;
+}
+.flex-wrap-reverse {  /* 反向换行 */
+  flex-wrap: wrap-reverse;
+}
+.flex-nowrap {        /* 不换行（默认） */
+  flex-wrap: nowrap;
+}
+
+/* 单个项目对齐方式（覆盖容器设置） */
+.flex-self-auto {     /* 继承容器的align-items值 */
+  align-self: auto;
+}
+.flex-self-start {    /* 项目顶部对齐 */
+  align-self: flex-start;
+}
+.flex-self-end {      /* 项目底部对齐 */
+  align-self: flex-end;
+}
+.flex-self-center {   /* 项目垂直居中 */
+  align-self: center;
+}
+.flex-self-baseline { /* 项目基线对齐 */
+  align-self: baseline;
+}
+.flex-self-stretch {  /* 项目拉伸填充 */
+  align-self: stretch;
+}
+
+/* 项目伸缩比例 */
+.flex-grow-0 {        /* 不放大（默认） */
+  flex-grow: 0;
+}
+.flex-grow-1 {        /* 等分放大剩余空间 */
+  flex-grow: 1;
+}
+.flex-shrink-0 {      /* 不缩小 */
+  flex-shrink: 0;
+}
+.flex-shrink-1 {      /* 等比例缩小（默认） */
+  flex-shrink: 1;
+}
+
+/* ====================== */
+/* 常用组合类（提高开发效率） */
+/* ====================== */
+
+/* 完全居中（水平和垂直都居中） */
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* 两端对齐 + 垂直居中（常见导航栏布局） */
+.flex-between-center {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* 均匀分布 + 垂直居中 */
+.flex-around-center {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+/* 左对齐 + 垂直居中 */
+.flex-start-center {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+/* 右对齐 + 垂直居中 */
+.flex-end-center {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+/* 垂直方向 + 居中（常见表单布局） */
+.flex-column-center {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* 垂直方向 + 两端对齐 */
+.flex-column-between {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* 垂直方向 + 均匀分布 */
+.flex-column-around {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+
+/* ====================== */
+/* 间距控制（使用gap属性） */
+/* ====================== */
+
+.flex-gap-5 > * { margin-right: 5rpx; }
+.flex-gap-5 > *:last-child { margin-right: 0; }
+.flex-gap-10 > * { margin-right: 10rpx; }
+.flex-gap-10 > *:last-child { margin-right: 0; }
+.flex-gap-15 > * { margin-right: 15rpx; }
+.flex-gap-15 > *:last-child { margin-right: 0; }
+.flex-gap-20 > * { margin-right: 20rpx; }
+.flex-gap-20 > *:last-child { margin-right: 0; }
+.flex-gap-25 > * { margin-right: 25rpx; }
+.flex-gap-25 > *:last-child { margin-right: 0; }
+.flex-gap-30 > * { margin-right: 30rpx; }
+.flex-gap-30 > *:last-child { margin-right: 0; }
+.flex-gap-35 > * { margin-right: 35rpx; }
+.flex-gap-35 > *:last-child { margin-right: 0; }
+.flex-gap-40 > * { margin-right: 40rpx; }
+.flex-gap-40 > *:last-child { margin-right: 0; }
+.flex-gap-45 > * { margin-right: 45rpx; }
+.flex-gap-45 > *:last-child { margin-right: 0; }
+.flex-gap-50 > * { margin-right: 50rpx; }
+.flex-gap-50 > *:last-child { margin-right: 0; }
+.flex-gap-55 > * { margin-right: 55rpx; }
+.flex-gap-55 > *:last-child { margin-right: 0; }
+.flex-gap-60 > * { margin-right: 60rpx; }
+.flex-gap-60 > *:last-child { margin-right: 0; }

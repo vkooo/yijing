@@ -1,0 +1,14 @@
+{
+    "name": "Poster",
+    "alias": "poster",
+    "description": "",
+    "keywords": [],
+    "active": 1,
+    "order": 0,
+    "providers": [
+        "Modules\\Poster\\Providers\\PosterServiceProvider"
+    ],
+    "aliases": {},
+    "files": [],
+    "requires": []
+}

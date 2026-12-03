@@ -1,0 +1,22 @@
+::v-deep.diy-editor-content{
+    .el-form-item__label{
+        width: 80px;
+    }
+    .el-form-item__content{
+        flex: 1;
+        .el-slider{
+            margin-left: 10px;
+            width: calc(100% - 10px);
+        }
+    }
+    .diy-btn-center{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 20px;
+    }
+    .diy-group{
+        border: 1px dashed #c2c2c2;
+        border-radius: 1px;
+    }
+}

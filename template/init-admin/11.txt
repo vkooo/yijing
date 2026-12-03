@@ -1,0 +1,2 @@
+win打包
+npx electron-builder --win --x64

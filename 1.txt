@@ -1,0 +1,38 @@
+插件安装（文档）
+https://laravelmodules.com/docs/v5/compiling-assets
+
+php artisan module:make Blog
+
+进入/modules/Blog/Config 配置config.php文件
+进入/modules/Blog/Providers/RouteServiceProvider.php
+配置 请求路径
+进入/modules/Blog/Providers/ArticleServiceProvider.php
+修改 67行 Config导入
+
+生成migration文件
+php artisan module:make-migration create_posts_table Blog
+
+
+1. 生成数据表
+php artisan migrate
+2. 添加数据
+php artisan db:seed
+
+
+php artisan module:migrate Kefu
+
+
+路由里面加noNeedAuth可无需鉴权
+Route::get('get/{name}/{key?}', ['uses' => 'SettingController@get', 'noNeedAuth' => true]);
+
+刷新 composer
+composer dump-autoload
+
+启动客服
+php artisan sg-kefu-worker:server start -d
+
+
+无线获取上级
+ Category::find($data->id)->getAncestorIds()
+ Category::find($data->id)->getAncestors()
+

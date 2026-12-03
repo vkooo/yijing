@@ -1,0 +1,51 @@
+// ==========================================
+// 全局配置变量 (随时可一键切换 px 或 rpx)
+// ==========================================
+$unit: rpx;         // 建议：如果在 UniApp 开发小程序，强烈建议统一改为 rpx
+$spacing-max: 100; // 极度建议不要超过 100，大部分间距 100 以内绝对够用
+$radius-max: 60;   // 圆角最大值
+$font-max: 60;     // 字体最大值
+
+// ==========================================
+// 1. 核心布局工具：内外边距 (Margin & Padding)
+// ==========================================
+// 利用 SCSS 嵌套循环，将 margin 和 padding 合并生成，消除冗余代码
+@each $prefix, $prop in (m: margin, p: padding) {
+  @for $i from 0 through $spacing-max {
+    // 统一方向
+    .#{$prefix}-#{$i} { #{$prop}: #{$i}#{$unit} !important; }
+    // 单边方向
+    .#{$prefix}-t-#{$i} { #{$prop}-top: #{$i}#{$unit} !important; }
+    .#{$prefix}-b-#{$i} { #{$prop}-bottom: #{$i}#{$unit} !important; }
+    .#{$prefix}-l-#{$i} { #{$prop}-left: #{$i}#{$unit} !important; }
+    .#{$prefix}-r-#{$i} { #{$prop}-right: #{$i}#{$unit} !important; }
+    // 双边方向 (X轴/Y轴)
+    .#{$prefix}-lr-#{$i} { 
+      #{$prop}-left: #{$i}#{$unit} !important; 
+      #{$prop}-right: #{$i}#{$unit} !important; 
+    }
+    .#{$prefix}-tb-#{$i} { 
+      #{$prop}-top: #{$i}#{$unit} !important; 
+      #{$prop}-bottom: #{$i}#{$unit} !important; 
+    }
+  }
+}
+
+// ==========================================
+// 2. 视觉修饰：圆角、字体大小、字重
+// ==========================================
+// 圆角
+@for $i from 0 through $radius-max {
+  .b-r-#{$i} { border-radius: #{$i}#{$unit} !important; }
+}
+
+// 字体大小 (从 10 开始即可)
+@for $i from 10 through $font-max {
+  .fs-#{$i} { font-size: #{$i}#{$unit} !important; }
+}
+
+// 字重 (100 - 900 是 CSS 标准规范)
+@for $i from 1 through 9 {
+  $weight: $i * 100;
+  .fw-#{$weight} { font-weight: #{$weight} !important; }
+}

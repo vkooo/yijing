@@ -1,0 +1,104 @@
+:root,
+page {
+	/* 主色体系 */
+	--vk-primary: #{$vk-primary};
+
+	/* 页面背景 */
+	--vk-background: #f7f7f7;
+	--vk-tag-active-bgColor: rgba(224, 46, 36, 0.1);
+
+
+	color: #000000;
+	background: var(--vk-background);
+}
+
+/* 品牌色工具类：页面自定义文字、背景和边框统一使用。 */
+.vk-primary-text {
+	color: var(--vk-primary) !important;
+}
+.vk-primary-bg {
+	background-color: var(--vk-primary) !important;
+}
+.vk-primary-border {
+	border-color: var(--vk-primary) !important;
+}
+
+/* uView 在文字节点上写了行内字号，这里统一提升普通和大号按钮。 */
+.u-button--normal .u-button__text,
+.u-button--normal .u-button__loading-text {
+	font-size: 15px !important;
+}
+.u-button--large .u-button__text,
+.u-button--large .u-button__loading-text {
+	font-size: 17px !important;
+}
+// 顶部
+.nav{
+	height: var(--status-bar-height);// --status-bar-height系统状态栏高度
+}
+button::after {
+  border: none;
+}
+button {
+  border-radius:0;
+}
+.bb-1{
+	border-bottom: 1rpx solid #E2E4EA;
+}
+
+.nav-right-btn{
+	color: #ffffff;
+	font-size: 28rpx;
+}
+
+.vk-line {
+	width: 6rpx;
+	height: 30rpx;
+	margin-right: 14rpx;
+	border-radius: 4rpx;
+	background: var(--vk-primary);
+}
+
+.text-center{
+	text-align: center;
+}
+
+.submit-wrap {
+	position: fixed;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 25rpx 30rpx calc(25rpx + env(safe-area-inset-bottom));
+	background: #fff;
+	box-shadow: 0 -4rpx 8rpx rgba(0, 0, 0, 0.03);
+	z-index: 10;
+}
+
+/* 资金记录页公共列表样式 */
+.finance-record-page {
+	min-height: 100vh;
+	background: #fff;
+}
+.finance-record-row {
+	min-height: 170rpx;
+	border-bottom: 1rpx solid #eee;
+}
+.finance-record-title,
+.finance-record-amount {
+	color: #222;
+}
+.finance-record-order,
+.finance-record-time,
+.finance-record-status {
+	color: #999;
+}
+.finance-record-amount.is-income,
+.finance-record-status.is-failed {
+	color: var(--vk-primary);
+}
+.finance-record-status.is-success {
+	color: #31a66a;
+}
